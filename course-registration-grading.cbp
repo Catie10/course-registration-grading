@@ -30,9 +30,26 @@
 		</Build>
 		<Compiler>
 			<Add option="-Wall" />
+			<Add option="-std=gnu++17" />
 			<Add option="-fexceptions" />
 		</Compiler>
-		<Unit filename="main.cpp" />
+		<Unit filename="src/Course.cpp" />
+		<Unit filename="src/Course.h" />
+		<Unit filename="src/CourseStatus.cpp" />
+		<Unit filename="src/CourseStatus.h" />
+		<Unit filename="src/Department.cpp" />
+		<Unit filename="src/Department.h" />
+		<Unit filename="src/Exceptions.cpp" />
+		<Unit filename="src/Exceptions.h" />
+		<Unit filename="src/InputHelper.cpp" />
+		<Unit filename="src/InputHelper.h" />
+		<Unit filename="src/MainMenu.cpp" />
+		<Unit filename="src/MainMenu.h" />
+		<Unit filename="src/Student.cpp" />
+		<Unit filename="src/Student.h" />
+		<Unit filename="src/User.cpp" />
+		<Unit filename="src/User.h" />
+		<Unit filename="src/main.cpp" />
 		<Extensions>
 			<lib_finder disable_auto="1" />
 		</Extensions>
