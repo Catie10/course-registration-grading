@@ -31,12 +31,12 @@ void Instructor::showMenu(Department& dept) {
     while (true) {
         std::cout << "\nInstructor Menu\n"
                   << "1. Show my courses\n"
-                  << "2. Add an assessment\n"
+                  << "2. Add assessment\n"
                   << "3. Change grading policy\n"
                   << "4. Start grading\n"
-                  << "5. Enter a score\n"
+                  << "5. Enter scores\n"
                   << "6. Finalize grades\n"
-                  << "7. Print grade list\n"
+                  << "7. Show grade list\n"
                   << "8. Logout\n";
         int choice = InputHelper::readInt("Choose one: ");
         try {

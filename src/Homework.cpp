@@ -7,6 +7,6 @@ Homework::Homework(const std::string& name, double weight, double maxScore)
         throw InvalidScoreException("Maximum homework score must be positive");
 }
 
-void Homework::validateScore(double score) const { checkRange(score, maxScore); }
+double Homework::getMaxScore() const { return maxScore; }
 
-double Homework::toPercent(double score) const { return score / maxScore * 100; }
+double Homework::contribution(double score) const { return getWeight() * score / maxScore; }

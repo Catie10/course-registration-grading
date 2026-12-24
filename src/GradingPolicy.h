@@ -2,6 +2,7 @@
 #define GRADINGPOLICY_H
 #include <string>
 
+// Strategy pattern: each course holds a policy that can be replaced while it is Open.
 class GradingPolicy {
 public:
     virtual ~GradingPolicy();

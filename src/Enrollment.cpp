@@ -21,7 +21,8 @@ void Enrollment::resizeScores(std::size_t count) { scores.resize(count, 0.0); }
 double Enrollment::calculateAverage(const std::vector<Assessment*>& assessments) {
     double total = 0;
     for (std::size_t i = 0; i < assessments.size() && i < scores.size(); ++i)
-        total += assessments[i]->toPercent(scores[i]) * assessments[i]->getWeight() / 100;
+        total += assessments[i]->contribution(scores[i]);
+    // Bonus points cannot raise the average above 100.
     if (total > 100) total = 100;
     average = std::round(total * 100) / 100;
     return average;

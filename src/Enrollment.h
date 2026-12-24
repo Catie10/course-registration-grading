@@ -7,6 +7,7 @@
 class Student;
 class Assessment;
 
+// Registration of one student in a course, with scores and final result.
 class Enrollment {
 private:
     Student* student;

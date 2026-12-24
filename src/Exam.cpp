@@ -7,8 +7,8 @@ Exam::Exam(const std::string& name, double weight, double minScore)
         throw InvalidScoreException("Minimum exam score must be between 0 and 100");
 }
 
-void Exam::validateScore(double score) const { checkRange(score, 100); }
-
-double Exam::toPercent(double score) const { return score; }
-
 bool Exam::isPassing(double score) const { return score >= minScore; }
+
+double Exam::getMaxScore() const { return 100; }
+
+double Exam::contribution(double score) const { return getWeight() * score / 100; }
