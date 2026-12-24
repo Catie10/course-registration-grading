@@ -1,3 +1,6 @@
+// Author: Alpay Berberoglu
+// Date: 24.12.2026
+
 #include "LetterGrading.h"
 
 std::string LetterGrading::letterFor(double average, bool passed) const {

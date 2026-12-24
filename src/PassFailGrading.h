@@ -1,3 +1,6 @@
+// Author: Alpay Berberoglu
+// Date: 24.12.2026
+
 #ifndef PASSFAILGRADING_H
 #define PASSFAILGRADING_H
 #include "GradingPolicy.h"

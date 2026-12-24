@@ -1,3 +1,6 @@
+// Author: Alpay Berberoglu
+// Date: 24.12.2026
+
 #ifndef ASSESSMENT_H
 #define ASSESSMENT_H
 #include <string>

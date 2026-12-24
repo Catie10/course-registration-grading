@@ -1,3 +1,6 @@
+// Author: Alpay Berberoglu
+// Date: 24.12.2026
+
 #ifndef EXAM_H
 #define EXAM_H
 #include "Assessment.h"

@@ -1,3 +1,6 @@
+// Author: Alpay Berberoglu
+// Date: 24.12.2026
+
 #ifndef INSTRUCTOR_H
 #define INSTRUCTOR_H
 #include "User.h"

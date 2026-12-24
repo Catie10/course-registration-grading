@@ -1,3 +1,6 @@
+// Author: Alpay Berberoglu
+// Date: 24.12.2026
+
 #include "Instructor.h"
 #include "Department.h"
 #include "Course.h"

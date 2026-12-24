@@ -1,3 +1,6 @@
+// Author: Alpay Berberoglu
+// Date: 24.12.2026
+
 #ifndef LETTERGRADING_H
 #define LETTERGRADING_H
 #include "GradingPolicy.h"

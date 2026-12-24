@@ -1,3 +1,6 @@
+// Author: Alpay Berberoglu
+// Date: 24.12.2026
+
 #ifndef ENROLLMENT_H
 #define ENROLLMENT_H
 #include <cstddef>

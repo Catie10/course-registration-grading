@@ -1,3 +1,6 @@
+// Author: Alpay Berberoglu
+// Date: 24.12.2026
+
 #ifndef HOMEWORK_H
 #define HOMEWORK_H
 #include "Assessment.h"

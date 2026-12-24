@@ -1,3 +1,6 @@
+// Author: Alpay Berberoglu
+// Date: 24.12.2026
+
 #ifndef GRADINGPOLICY_H
 #define GRADINGPOLICY_H
 #include <string>

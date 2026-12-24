@@ -1,3 +1,6 @@
+// Author: Alpay Berberoglu
+// Date: 24.12.2026
+
 // Test program for the grading classes. Build it with the "TestGrading" target.
 #include "Course.h"
 #include "Student.h"

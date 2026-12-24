@@ -1,3 +1,6 @@
+// Author: Alpay Berberoglu
+// Date: 24.12.2026
+
 #include "Enrollment.h"
 #include "Assessment.h"
 #include "Exceptions.h"
