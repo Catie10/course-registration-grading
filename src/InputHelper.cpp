@@ -1,3 +1,5 @@
+// Author: Hatice Tugba Bayraktar
+// Date: 25.12.2026
 #include "InputHelper.h"
 #include <iostream>
 #include <limits>

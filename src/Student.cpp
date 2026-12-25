@@ -1,3 +1,5 @@
+// Author: Hatice Tugba Bayraktar
+// Date: 25.12.2026
 #include "Student.h"
 #include "Department.h"
 #include "Course.h"

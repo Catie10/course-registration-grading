@@ -1,3 +1,5 @@
+// Author: Hatice Tugba Bayraktar
+// Date: 25.12.2026
 #ifndef COURSE_H
 #define COURSE_H
 #include <string>

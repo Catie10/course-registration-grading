@@ -1,3 +1,5 @@
+// Author: Hatice Tugba Bayraktar
+// Date: 25.12.2026
 #ifndef DEPARTMENT_H
 #define DEPARTMENT_H
 #include <string>
