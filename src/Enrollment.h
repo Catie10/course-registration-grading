@@ -1,3 +1,6 @@
+// Author: Alpay Berberoglu
+// Date: 24.12.2026
+
 #ifndef ENROLLMENT_H
 #define ENROLLMENT_H
 #include <cstddef>
@@ -7,6 +10,7 @@
 class Student;
 class Assessment;
 
+// Registration of one student in a course, with scores and final result.
 class Enrollment {
 private:
     Student* student;

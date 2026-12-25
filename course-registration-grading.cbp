@@ -27,6 +27,15 @@
 					<Add option="-s" />
 				</Linker>
 			</Target>
+			<Target title="TestGrading">
+				<Option output="bin/TestGrading/test-grading" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/TestGrading/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
 		</Build>
 		<Compiler>
 			<Add option="-Wall" />
@@ -57,7 +66,10 @@
 		<Unit filename="src/Instructor.h" />
 		<Unit filename="src/LetterGrading.cpp" />
 		<Unit filename="src/LetterGrading.h" />
-		<Unit filename="src/main.cpp" />
+		<Unit filename="src/main.cpp">
+			<Option target="Debug" />
+			<Option target="Release" />
+		</Unit>
 		<Unit filename="src/MainMenu.cpp" />
 		<Unit filename="src/MainMenu.h" />
 		<Unit filename="src/PassFailGrading.cpp" />
@@ -66,6 +78,9 @@
 		<Unit filename="src/Project.h" />
 		<Unit filename="src/Student.cpp" />
 		<Unit filename="src/Student.h" />
+		<Unit filename="src/TestGrading.cpp">
+			<Option target="TestGrading" />
+		</Unit>
 		<Unit filename="src/User.cpp" />
 		<Unit filename="src/User.h" />
 		<Extensions>

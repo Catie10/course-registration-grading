@@ -1,12 +1,15 @@
+// Author: Alpay Berberoglu
+// Date: 24.12.2026
+
 #ifndef ASSESSMENT_H
 #define ASSESSMENT_H
 #include <string>
 
+// Abstract graded component of a course (exam, homework or project).
 class Assessment {
-protected:
+private:
     std::string name;
     double weight;
-    void checkRange(double score, double maxAllowed) const;
 public:
     Assessment(const std::string& name, double weight);
     virtual ~Assessment();
@@ -14,9 +17,12 @@ public:
     Assessment& operator=(const Assessment&) = delete;
     const std::string& getName() const;
     double getWeight() const;
-    virtual void validateScore(double score) const = 0;
-    // Converts the raw score to the 0-100 scale (a project may exceed 100 with bonus).
-    virtual double toPercent(double score) const = 0;
+    virtual double getMaxScore() const = 0;
+    // Throws InvalidScoreException if the score is not between 0 and getMaxScore().
+    void validateScore(double score) const;
+    // Returns the points that the score adds to the course average.
+    virtual double contribution(double score) const = 0;
+    // True by default; only exams have a minimum requirement.
     virtual bool isPassing(double score) const;
 };
 
