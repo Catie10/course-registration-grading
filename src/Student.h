@@ -1,3 +1,5 @@
+// Author: Hatice Tugba Bayraktar
+// Date: 25.12.2026
 #ifndef STUDENT_H
 #define STUDENT_H
 #include "User.h"

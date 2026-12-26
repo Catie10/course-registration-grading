@@ -1,3 +1,5 @@
+// Author: Hatice Tugba Bayraktar
+// Date: 25.12.2026
 #ifndef EXCEPTIONS_H
 #define EXCEPTIONS_H
 #include <stdexcept>
