@@ -25,7 +25,7 @@ void createSampleData(Department& dept) {
     Student* ayse = new Student(1002, "Ayse Demir", "ademir", "12345");
     Student* can = new Student(1003, "Can Ozturk", "cozturk", "12345");
     Student* elif = new Student(1004, "Elif Sahin", "esahin", "12345");
-    Student* burak = new Student(1005, "Burak Celik", "bcelik", "12345", 8);
+    Student* burak = new Student(1005, "Burak Celik", "bcelik", "12345", 7);
     dept.addUser(ali);
     dept.addUser(ayse);
     dept.addUser(can);
